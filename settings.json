@@ -1,0 +1,30 @@
+{
+  "anacondaPath": "C:\\College_Files\\Softwares.2\\Anaconda",
+  "terminal.integrated.profiles.windows": {
+    "Anaconda PowerShell": {
+      "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "args": [
+        "-ExecutionPolicy",
+        "Bypass",
+        "-NoExit",
+        "-Command",
+        "& 'C:\\College_Files\\Softwares.2\\Anaconda\\Scripts\\activate' 'C:\\College_Files\\Softwares.2\\Anaconda'"
+      ],
+      "icon": "terminal-powershell"
+    },
+    "Anaconda CMD": {
+      "path": "C:\\Windows\\System32\\cmd.exe",
+      "args": [
+        "/K",
+        "C:\\College_Files\\Softwares.2\\Anaconda\\Scripts\\activate.bat",
+        "base"
+      ],
+      "icon": "terminal-cmd"
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Anaconda PowerShell",
+  "python.analysis.diagnosticSeverityOverrides": 
+    {
+      "reportGeneralTypeIssues": "none"
+    }
+}
